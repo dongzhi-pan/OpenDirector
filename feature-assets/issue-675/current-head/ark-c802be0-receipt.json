@@ -1,0 +1,59 @@
+{
+  "testedHead": "c802be0e7a27e93a2170108f5fcd5fe79b3e2087",
+  "capturedAt": "2026-12-04T08:14:14.515859+00:00",
+  "configuration": {
+    "url": "https://gateway.example/doubao/api/v3",
+    "modelId": "doubao-seedance-2-0-260128",
+    "protocol": "volcengine",
+    "capabilityAutoCheck": false
+  },
+  "screenshotSHA256": "0a0356da84e35b497fbf5bf0ef45938df008875ac4346530b920699ccad68a0b",
+  "backend": "PR worktree core/API, clean c802be0 HEAD",
+  "frontend": "existing production dist, no frontend modifications in this PR",
+  "realProviderCall": false,
+  "models": [
+    {
+      "modelId": "doubao-seedance-2-0-260128",
+      "status": "unknown",
+      "reasonCode": "not_checked",
+      "operations": [
+        {
+          "operation": "video_generation",
+          "profile": "text_to_video",
+          "method": "POST",
+          "path": "/doubao/api/v3/contents/generations/tasks",
+          "output": "video",
+          "status": "unknown",
+          "reasonCode": "not_checked",
+          "checkedAt": null,
+          "expiresAt": null,
+          "declaration": {
+            "status": "unknown",
+            "reasonCode": "not_checked",
+            "checkedAt": null,
+            "expiresAt": null
+          },
+          "inputDetails": []
+        },
+        {
+          "operation": "video_generation",
+          "profile": "image_to_video",
+          "method": "POST",
+          "path": "/doubao/api/v3/contents/generations/tasks",
+          "output": "video",
+          "status": "unknown",
+          "reasonCode": "not_checked",
+          "checkedAt": null,
+          "expiresAt": null,
+          "declaration": {
+            "status": "unknown",
+            "reasonCode": "not_checked",
+            "checkedAt": null,
+            "expiresAt": null
+          },
+          "inputDetails": []
+        }
+      ]
+    }
+  ]
+}
